@@ -41,5 +41,6 @@
 - PyData Hamburg, 26.07.2020: [Python for Big Data in Climate Science](https://www.youtube.com/watch?v=7YORS4pf-8k)
 - DKRZ Tech Talk, 01.09.2020: [Intake - Taking the pain out of climate data
 access](https://www.youtube.com/watch?v=urL17kRUinE&feature=youtu.be)
+- Earthmover Webinar, 11.11.2026: [StormscopeUS GPU-based low-latency nowcasting](https://youtu.be/MK4SWY7y_E0?t=277&si=sSHDrCJTe_ffDmFF)
 
 ![github stats](https://github-readme-stats.vercel.app/api?username=aaronspring&show_icons=true)
