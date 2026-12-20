@@ -5,7 +5,7 @@
 [![Website Badge](https://img.shields.io/badge/My-Website-black)](https://aaronspring.github.io)
 
 - 👋 Hi, I’m Aaron.
-- 🚀 [I help data teams ship low-latency geospatial data products](https://aaronspring.github.io): Freelancing geospatial cloud data engineer, side projects as ML/AI engineer 
+- 🚀 [Freelance geospatial cloud data engineer](https://aaronspring.github.io): I help data teams ship low-latency, cloud-native weather and climate data products (ERA5, NWP, AI weather prediction) with xarray, Dask, Zarr and Icechunk. Side projects as ML/AI engineer
 - 🤖 moved into industry as Data scientist at XING developing deep learning CTR models and XING Recruiting Agent
 - 👨‍💻 used to work in academia on decadal carbon cycle predictions at [@mpi_meteo](https://mpimet.mpg.de/startseite) funded by [@4c_h2020](https://twitter.com/4c_h2020)
 - ⚛️ studied physics in Heidelberg with PhD from Max-Planck-Institute for Meteorology in Hamburg
