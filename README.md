@@ -22,6 +22,7 @@
 - ✨ passionate about [making climate data easily usable](https://github.com/aaronspring/remote_climate_data/) in python with [`xarray`](https://github.com/pydata/xarray/) and [`intake`](https://github.com/intake/intake) [plugins](https://intake.readthedocs.io/en/latest/plugin-directory.html)
 - 🏟️ [Fifa World Cup 2026 climate](https://github.com/aaronspring/world-cup-climate) heat during matches based on latest ECMWF forecasts
 - 🌊 [Flood forecast for Overwerder](https://aaronspring.github.io/wasserstandvorhersage_overwerder/) merging pegelonline forecasts to specific location of flood-risk garden house plots near Hamburg [`wasserstandvorhersage_overwerder`](https://github.com/aaronspring/wasserstandvorhersage_overwerder)
+- 🧒 [Find your kita or school in your neighbourhood](https://aaronspring.github.io/zu-fuss-zu-kita-und-schule/)
 
 ### AI engineer
 - 🤖 nocode telegram scripted and AI conversation automation for non-tech users [stealth]
