@@ -31,6 +31,14 @@
 - 💾 core contributor to the freelancer invoice and contract management [tuttle](https://github.com/tuttle-dev/tuttle) 
 
 
+## [aaronspring.github.io](https://aaronspring.github.io/) site map
+
+- 🏠 [Professional freelancer website](https://aaronspring.github.io/): freelance geospatial cloud data engineering, services and selected work
+- 🌊 [Flood forecast for Overwerder](https://aaronspring.github.io/wasserstandvorhersage_overwerder/): tidal Elbe water levels for the coming days with a storm surge map (in German)
+- 🧒 [Kita and school finder Hamburg](https://aaronspring.github.io/zu-fuss-zu-kita-und-schule/): the 10 nearest kitas or schools within walking distance of your address (in German and English)
+- 🏟️ [World Cup 2026 match climate](https://aaronspring.github.io/world-cup-climate/): ECMWF heat forecasts for every venue, compared to each team's home
+- 🖍️ [LLM cliché highlighter](https://aaronspring.github.io/llm-cliche-highlighter-de/): marks typical LLM phrases in German and English texts
+
 ## Scientific papers
 - 📋 reproducible science following [Irving, 2015 (BAMS)](http://journals.ametsoc.org/doi/full/10.1175/BAMS-D-15-00010.1):
   - [Spring and Ilyina, 2020, Geophys. Res. Lett.](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2019GL085311) [repo](https://github.com/aaronspring/Spring_and_Ilyina_2020_GRL)
