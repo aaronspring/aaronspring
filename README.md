@@ -35,7 +35,7 @@
 
 Everything hosted on [aaronspring.github.io](https://aaronspring.github.io/):
 
-- 🏠 [Portfolio](https://aaronspring.github.io/): freelance geospatial cloud data engineering, services and selected work
+- 🏠 [Professional freelancer website](https://aaronspring.github.io/): freelance geospatial cloud data engineering, services and selected work
 - 🌊 [Flood forecast for Overwerder](https://aaronspring.github.io/wasserstandvorhersage_overwerder/): tidal Elbe water levels for the coming days with a storm surge map (in German)
 - 🧒 [Kita and school finder Hamburg](https://aaronspring.github.io/zu-fuss-zu-kita-und-schule/): the 10 nearest kitas or schools within walking distance of your address (in German and English)
 - 🏟️ [World Cup 2026 match climate](https://aaronspring.github.io/world-cup-climate/): ECMWF heat forecasts for every venue, compared to each team's home
