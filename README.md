@@ -31,9 +31,7 @@
 - 💾 core contributor to the freelancer invoice and contract management [tuttle](https://github.com/tuttle-dev/tuttle) 
 
 
-## Site map
-
-Everything hosted on [aaronspring.github.io](https://aaronspring.github.io/):
+## [aaronspring.github.io](https://aaronspring.github.io/) site map
 
 - 🏠 [Professional freelancer website](https://aaronspring.github.io/): freelance geospatial cloud data engineering, services and selected work
 - 🌊 [Flood forecast for Overwerder](https://aaronspring.github.io/wasserstandvorhersage_overwerder/): tidal Elbe water levels for the coming days with a storm surge map (in German)
